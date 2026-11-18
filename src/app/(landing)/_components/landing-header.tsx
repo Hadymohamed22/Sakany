@@ -14,14 +14,17 @@ export default function LandingHeader() {
           {/* Sign in */}
           <Button
             variant={"ghost"}
-            render={<Link href={"/login"} />}
+            render={<Link href={"/auth/login"} />}
             nativeButton={false}
           >
             تسجيل الدخول
           </Button>
 
           {/* Register */}
-          <Button render={<Link href={"/register"} />} nativeButton={false}>
+          <Button
+            render={<Link href={"/auth/register"} />}
+            nativeButton={false}
+          >
             إنشاء حساب جديد
           </Button>
         </div>
