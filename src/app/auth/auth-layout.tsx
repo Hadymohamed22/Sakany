@@ -10,7 +10,7 @@ export default function AuthLayout({ children, layoutColumnContent }: Props) {
   return (
     <div className="auth-layout grid md:grid-cols-2 min-h-screen">
       {/* LayoutContent */}
-      <div className="layout-content bg-[radial-gradient(circle_at_50%_40%,#2A6F5E_0%,#0D483D_55%,#082D27_100%)]">
+      <div className="layout-content hidden md:flex items-center justify-center bg-[radial-gradient(circle_at_50%_40%,#2A6F5E_0%,#0D483D_55%,#082D27_100%)]">
         {layoutColumnContent}
       </div>
 
@@ -23,8 +23,8 @@ export default function AuthLayout({ children, layoutColumnContent }: Props) {
           </Link>
         </div>
 
-        {/* Form */}
-        {children}
+        {/* content */}
+        <div className="main-content">{children}</div>
 
         {/* Footer */}
         <footer className="text-center text-gray-500 text-xs">
